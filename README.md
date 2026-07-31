@@ -51,3 +51,15 @@ You can do this on your own, it's pretty easy, but I'll leave my config here any
 
 For compiled KWin effects like this one, a simple "Apply" isn't always enough — **log out and back in** to make sure the new values are actually loaded.
 
+--------
+
+# **Plasmoids and Wallpaper**
+### 1.Wallpaper
+https://motionbgs.com/castle-beyond-the-clouds
+
+### 2.Taskbar Media Plasmoid
+https://github.com/ccatterina/plasmusic-toolbar
+
+### 3.Calendar
+https://www.opendesktop.org/p/2147850
+
